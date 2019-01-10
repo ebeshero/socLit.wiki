@@ -1,0 +1,14 @@
+## Science fiction 
+
+* What is science fiction and how is it relevant to social issues?
+* Robert Scholes's definition of science fiction (1975): 
+    * “a fictional exploration of human situations made perceptible by the implications of recent science” 
+    * Not necessarily scientific, doesn’t substitute for science. It’s the fictional possibilities that matter
+(Source: Robert Scholes, *Structural Fabulation: An Essay on Fiction of the Future* (Indiana UP, 1975) 2.)
+
+* Darko Suvin (1979): Science fiction is **"literature of cognitive estrangement"** (NOT realistic)
+    * SF introduces a "strange newness" that has to *sound possible*, and *as if* real or realistic
+    * “a literary genre whose necessary and sufficient conditions are the presence and interaction of **estrangement** and **cognition**, and whose main formal device is **an imaginative framework alternative to the author’s empirical environment**.” 
+    * (empirical = what can be observed in the real world. Here, Sci Fi must be outside the empirical world of the author. (Source: Source: Darko Suvin, Metamorphoses of Science Fiction: On the Poetics and History of a Literary Genre (Yale UP, 1979), 4, 7-8.) 
+
+
