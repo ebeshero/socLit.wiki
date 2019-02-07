@@ -3,11 +3,11 @@ Choose a cluster of sketches you've read so far to comment on what Carr might be
 ### Totem poles:
 What kinds of forms is Carr seeing and drawn to? How are the poles related to the people in the sketches? 
 
-Contexts and visuals on:
-* totem poles generally: <https://www.warpaths2peacepipes.com/native-american-culture/totem-poles.htm> 
-* mortuary poles: 
-    * <https://www.ranker.com/list/haida-mortuary-pole-facts/keith-burnside>
-    * <https://www.donsmaps.com/mortuarypolesgraves.html>
+* Contexts and visuals on:
+    * totem poles generally: <https://www.warpaths2peacepipes.com/native-american-culture/totem-poles.htm> 
+    * mortuary poles: 
+        * <https://www.ranker.com/list/haida-mortuary-pole-facts/keith-burnside>
+        * <https://www.donsmaps.com/mortuarypolesgraves.html>
 
 
 ### Communities
