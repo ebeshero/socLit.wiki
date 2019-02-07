@@ -1,0 +1,12 @@
+Choose a cluster of sketches you've read so far to comment on what Carr might be trying to show us the people and places she is interacting with: Identify two or three sketches that convey impressions about the following:
+
+### Totem polls:
+What kinds of forms is Carr seeing and drawn to? How are the polls related to the people in the sketches? 
+
+
+### Communities
+What range of communities and living arrangements do we see for First Peoples in Carr's sketches? What changes do we see in these communities?
+
+
+### Impressions of people: 
+What kinds of characters does Carr seem drawn to describing, and what impressions of people does she want to leave us with? 
