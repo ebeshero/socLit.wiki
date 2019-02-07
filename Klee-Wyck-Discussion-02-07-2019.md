@@ -9,4 +9,7 @@ What range of communities and living arrangements do we see for First Peoples in
 
 
 ### Impressions of people: 
-What kinds of characters does Carr seem drawn to describing, and what impressions of people does she want to leave us with? 
+What kinds of people does Carr seem drawn to describing, and what impressions of people does she want to leave us with? Choose some representative passages that leave you with vivid impressions of people and consider what details she provides to give you these impressions. 
+
+### Emily Carr: who was she?
+How does Emily Carr depict herself in Klee Wyck? Consider how she characterizes herself, and her interactions with native groups and people she depends on. How do we get to know her—what kind of person does she appear to be?
